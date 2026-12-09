@@ -5,7 +5,7 @@ categories: [Java, Vaadin, Soccer, Optimization, Simulation]
 image: "Thumbnail.JPG"
 ---
 
-**Authors:** Ali Garst, [Ally Thomas](https://allygracethomas-cpu.github.io/allygracethomas/), Brayden Lessner
+**Authors:** Ali Garst, [Ally Thomas](https://allygracethomas-cpu.github.io/allygracethomas/), [Brayden Lessner](https://brayden-lessner.github.io/posts/computing_II/World_Cup.html)
 
 We built a tool that anyone can use to create the next World Cup and watch it play out in real time. You can pick up to 3 host countries and see the best stadiums on a map, build the 48 teams from the model's predictions or choose your own, place your bets, and then simulate all 103 matches. This post walks through each page and explains the models behind it.
 
